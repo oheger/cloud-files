@@ -24,15 +24,16 @@ lazy val VersionScala213 = "2.13.18"
 lazy val VersionScala3 = "3.3.9"
 
 /** Versions of compile-time dependencies. */
-lazy val VersionPekko = "1.1.4"
-lazy val VersionPekkoHttp = "1.2.0"
-lazy val VersionSlf4j = "2.0.17"
+lazy val VersionPekko = "1.7.1"
+lazy val VersionPekkoHttp = "1.5.0"
+lazy val VersionSlf4j = "2.0.20"
 
 /** Versions of test dependencies. */
-lazy val VersionScalaTest = "3.2.19"
-lazy val VersionScalaTestMockito = "3.2.19.0"
-lazy val VersionScalaXml = "2.4.0"
-lazy val VersionWireMock = "3.13.1"
+lazy val VersionByteBuddy = "1.18.17"
+lazy val VersionScalaTest = "3.2.20"
+lazy val VersionScalaTestMockito = "3.2.20.0"
+lazy val VersionScalaXml = "2.5.0"
+lazy val VersionWireMock = "3.13.3"
 
 lazy val supportedScalaVersions = List(VersionScala213, VersionScala3)
 
@@ -47,10 +48,12 @@ lazy val pekkoDependencies = Seq(
 
 lazy val testDependencies = Seq(
   "org.scalatest" %% "scalatest" % VersionScalaTest % Test,
-  "org.scalatestplus" %% "mockito-5-12" % VersionScalaTestMockito % Test,
+  "org.scalatestplus" %% "mockito-5-23" % VersionScalaTestMockito % Test,
   "org.apache.pekko" %% "pekko-actor-testkit-typed" % VersionPekko % Test,
   "org.wiremock" % "wiremock" % VersionWireMock % Test,
-  "org.slf4j" % "slf4j-simple" % VersionSlf4j % Test
+  "org.slf4j" % "slf4j-simple" % VersionSlf4j % Test,
+  "net.bytebuddy" % "byte-buddy" % VersionByteBuddy % Test,
+  "net.bytebuddy" % "byte-buddy-agent" % VersionByteBuddy % Test
 )
 
 /** Adapt the OSGi configuration. */

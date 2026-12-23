@@ -6,7 +6,7 @@
 - Docs are module-local: root `README.adoc` links to per-module `README.adoc` files; prefer those + source over guessing.
 
 ## Build / test commands (from `build.sbt`, `.github/workflows/scala.yml`)
-- CI uses JDK 21 (`setup-java temurin 21`) and sbt. SBT version is pinned in `project/build.properties` (`1.13.2`).
+- CI uses JDK 25 (`setup-java temurin 25`) and sbt. SBT version is pinned in `project/build.properties` (`1.13.2`).
 - Run unit tests (cross-built where configured): `sbt +test`
 - Run integration tests (all modules that define them): `sbt integrationTest:test` (CI does this as a separate job; not cross-built).
 - Module-scoped examples: `sbt core/test`, `sbt webDav/test`, `sbt "crypt/testOnly *CryptServiceSpec"`.

@@ -20,8 +20,8 @@ import com.github.sbt.osgi.OsgiKeys
 lazy val CloudFilesVersion = "0.11-SNAPSHOT"
 
 /** Supported Scala versions. */
-lazy val VersionScala213 = "2.13.16"
-lazy val VersionScala3 = "3.3.6"
+lazy val VersionScala213 = "2.13.18"
+lazy val VersionScala3 = "3.3.9"
 
 /** Versions of compile-time dependencies. */
 lazy val VersionPekko = "1.1.4"

@@ -16,7 +16,7 @@
 - Core API is `com.github.cloudfiles.core.FileSystem[ID, FILE, FOLDER, FOLDER_CONTENT]` returning `FileSystem.Operation` monads (`run(httpSender) => Future[...]`). Compose ops via for-comprehensions; side effects happen only on `run`.
 - HTTP is Apache Pekko HTTP via `core.http.HttpRequestSender` actor + extension actors (`MultiHostExtension`, auth/retry, factory). `localfs` operations ignore the sender (can pass `null`).
 - Extension/delegate pattern: extensible FSes implement `delegate.ExtensibleFileSystem`; decorators typically extend `delegate.DelegateFileSystem` (see `crypt/fs/*`).
-- Cross Scala versions are set per-module (`2.13.16`, `3.3.6`); root project does not publish/compile (`crossScalaVersions := Nil`).
+- Cross Scala versions are set per-module (`2.13.18`, `3.3.9`); root project does not publish/compile (`crossScalaVersions := Nil`).
 - OSGi metadata is configured via sbt-osgi; keep package/export conventions intact when adding/renaming public packages.
 
 ## Repo conventions / gotchas

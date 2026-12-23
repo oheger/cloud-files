@@ -24,8 +24,8 @@ lazy val VersionScala213 = "2.13.18"
 lazy val VersionScala3 = "3.3.9"
 
 /** Versions of compile-time dependencies. */
-lazy val VersionPekko = "1.7.1"
-lazy val VersionPekkoHttp = "1.5.0"
+lazy val VersionPekko = "2.0.0"
+lazy val VersionPekkoHttp = "2.0.1"
 lazy val VersionSlf4j = "2.0.20"
 
 /** Versions of test dependencies. */
